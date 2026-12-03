@@ -1,4 +1,4 @@
 # Physics-Engine
-<img width="640" height="640" alt="Icon" src="https://github.com/user-attachments/assets/4be04989-bd04-4422-bd57-361c2f3b1fbb" />
+<img width="243" height="243" alt="Icon" src="https://github.com/user-attachments/assets/738fd7b2-15a5-4600-b646-4833fc0c0d12" />
 
 Really basic physics engine about balls with some additional features. Fun to lose some time
